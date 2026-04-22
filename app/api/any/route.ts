@@ -1,0 +1,1 @@
+export async function GET(){ return new Response(process.env.API_KEY) }
